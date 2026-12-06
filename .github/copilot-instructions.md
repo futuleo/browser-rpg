@@ -1,5 +1,12 @@
 # Browser RPG project context
 
+- Never read, search, copy, print, edit or commit real `.env*` files or dump the
+  process environment. Only `.env.example` files with non-secret placeholders
+  may be inspected or edited. Use the app configuration helpers and example
+  variable names; keep this restriction for delegated agents too.
+- Keep raw configuration access centralized: server code uses validated NestJS
+  `ConfigService`, browser code uses `shared/config/env`. Only `VITE_*` values
+  are public browser settings; never put secrets in them.
 - This is a TypeScript browser online RPG: React + Phaser in `apps/web`, NestJS
   in `apps/server`, framework-independent contracts in `packages/shared`.
 - React UI uses pragmatic FSD. Phaser scenes, systems and mutable runtime stay

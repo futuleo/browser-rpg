@@ -1,0 +1,7 @@
+instructions: |
+  Never read, search, copy, print, edit or commit real .env* files or dump the
+  process environment. Only .env.example files with non-secret placeholders
+  may be inspected or edited. Use application configuration helpers and
+  variable names from the examples; never inspect actual secret values.
+  Keep this restriction for every delegated role. Do not disable the
+  environment guard or repository trust controls to complete a task.

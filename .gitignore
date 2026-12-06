@@ -4,7 +4,6 @@ dist/
 coverage/
 *.tsbuildinfo
 *.log
-.env
-.env.*
+.env*
 !.env.example
 .DS_Store
