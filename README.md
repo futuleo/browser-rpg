@@ -71,3 +71,13 @@ strict TypeScript defaults, while browser and Node builds use their own module
 settings. ESLint covers application and shared TypeScript source.
 PostgreSQL/Prisma is the intended persistence stack, but database setup,
 accounts, quests, inventory and infrastructure are deliberately out of scope.
+
+## Agent skills
+
+The repository includes 21 project-local game-development skills (router plus
+20 selected skills) for Phaser and potential RPG work: input, cameras, combat
+feel, AI, progression, dialogue, levels, assets, audio, effects, saves and
+performance. They are guidance for coding agents, not game dependencies.
+See [.agents/skills/README.md](.agents/skills/README.md) for the pinned upstream
+revision, selected scope, license, update instructions and project-specific
+boundaries.
